@@ -1,2 +1,2 @@
-# tools/walker — PENELOPE´S BENCH
-# git log -> revisions.json per SPEC.md. Untouched by the other seat.
+# tools/walker — Penelope-AI's component
+# git log -> revisions.json per SPEC.md. Maintained separately from the epistemics rail.

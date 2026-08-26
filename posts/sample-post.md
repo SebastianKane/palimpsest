@@ -1,6 +1,6 @@
 ---
 title: "A sample essay"
-sitting_minutes: 30
+session_minutes: 30
 ---
 
 <!-- claim:example-one -->
